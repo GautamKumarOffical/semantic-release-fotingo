@@ -3,7 +3,7 @@
   "version": "1.7.0",
   "description": "Semantic release plugin for fotingo",
   "main": "lib/index.js",
-  "repository": "git@github.com:tagoro9/semantic-release-fotingo.git",
+  "repository": "https://github.com/tagoro9/semantic-release-fotingo.git",
   "author": "Victor Mora",
   "license": "MIT",
   "scripts": {
